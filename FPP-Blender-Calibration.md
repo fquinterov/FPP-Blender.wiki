@@ -1,1 +1,1 @@
-a
+For calibration we use a circular calibration pattern that we can generate with the OpenCV library. [Guide for generation of calibration patterns with OpenCV 4.5.5](https://docs.opencv.org/4.5.5/da/d0d/tutorial_camera_calibration_pattern.html)
